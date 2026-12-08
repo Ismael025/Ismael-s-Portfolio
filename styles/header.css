@@ -1,0 +1,112 @@
+/* general styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #81a3b1;
+    color: #f5f6fa;
+    font-family: alial, sans-serif;
+}
+
+.header {
+     background-color: #233e4a;
+    height: auto;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #29344a;
+}
+
+.logo {
+    display: flex;
+    align-items:center;
+    gap: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo-box {
+    width: 55px;
+    height: 55px;
+    background-color: azure;
+    color: #101a30;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    gap: 36px;
+    align-items:center;
+    margin-left: auto;
+    margin-right: 50px;
+}
+
+.navbar a {
+    color: #d0d5e2;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    align-items: end;
+}
+
+.navbar a:hover{
+    color: #ffffff;
+}
+
+/* Theme button */
+#theme-button {
+    padding: 15px 27px;
+    border: 1px solid #39445a;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Light Theme */
+body.light {
+    background-color: #ffffff;
+    color: #101a30;
+}
+body.light .header {
+    background-color: #f5f6fa;
+    border-bottom: 1px solid #dddddd;
+}
+body.light .navbar a {
+    color: #101a30;
+}
+body.light #theme-button {
+    color: #101a30;
+    border-color: #bbbbbb;
+}
+
+/* Responsive design */
+@media (max-width: 850px) {
+    .header {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+ .navbar a {
+        font-size: 16px;
+    }
+
+}
